@@ -51,3 +51,12 @@ A collection of Object-Oriented Programming (OOP) practice programs and exercise
 - **`asdfasfsadf.cpp`**: Student class featuring an array of 5 subject marks as data members, with record input and display across multiple objects.
 - **`oiuytfd.cpp`**: Student class managing an array of 5 names with a member input function and a friend display function.
 - **`iuytresfdgh.cpp`**: Phone class encapsulation practice with a friend function accessing private price and model.
+- **`Topic 1 - Structures (struct, Member Access).cpp`**: `Rectangle` structure demonstrating struct declaration, member assignment, and output.
+- **`Topic-2 Nested Structures.cpp`**: `EmployeeRecord` structure with a nested `Date` struct for joining dates.
+- **`Topic-3 Structures with Functions & Array of Structures.cpp`**: `book` array passed to `addBookPrices()` to compute total price.
+- **`Topic-4 - Classes and Objects.cpp`**: `student` class with private members and public `setData()` and `show()` methods.
+- **`Basic stucture.cpp`**: Basic C++ class boilerplate structure.
+- **`ALL Topics Syntax.cpp`**: Comprehensive OOP midterm syntax reference and runnable examples covering PF basics through composition and inheritance.
+- **`Combined Warm-Up Question.cpp`**: `acc` class combining default, parameterized, and copy constructors with a `friend` `show()` function.
+- **`Untitled2.cpp`**: Starter template for access specifiers (`public`, `private`, `protected`) practice.
+- **`inheritance.cpp`**: Multilevel inheritance hierarchy (`Device` -> `Phone` -> `SmartPhone`) with constructor chaining and `protected` access.
